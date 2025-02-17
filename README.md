@@ -2,7 +2,6 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sanjaybaskaran01&label=Profile%20views&color=009127" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/sanjaybaskaran01?color=009127&label=Followers" alt="Followers" />
 </p>
 
 ---
