@@ -1,7 +1,1 @@
-
-
-I have built production software since 2022. My work spans **applied AI, developer workflows, and scalable backend systems**. It includes multimodal AI workflows, evidence-based evaluation, real-time systems for 10,000+ concurrent clients, an 80% cloud-cost reduction, and deployment automation.
-
-I am completing Carnegie Mellon's MSE in Scalable Systems. I am interested in backend and platform engineering, applied AI, developer tooling, distributed systems, and infrastructure-heavy full-stack work.
-
-[Portfolio](https://sanjaybaskaran.tech) · [LinkedIn](https://www.linkedin.com/in/sanjaybaskaran/) · [Email](mailto:sanjaybaskaran01@gmail.com)
+I was the founding engineer at Capx AI, where I designed the DEX schema, self-hosted the production Postgres, and owned the backend of a 350K-user trading app as daily trades grew 16x. I like digging into why things are slow: a rewrite of how we priced user holdings took our portfolio query from 26 seconds to 36 ms. I've also built a voice AI interviewer that cut recruiter screening from 55 minutes to 10, moved 5.5M+ records for 7 enterprise clients, and grew [Valorina](https://github.com/sanjaybaskaran01/Valorina), a Discord bot with 875K+ users. I'm finishing CMU's MSE in Scalable Systems (Dec 2026) and looking for backend, platform and applied AI roles. [sanjaybaskaran.tech](https://sanjaybaskaran.tech) · [LinkedIn](https://linkedin.com/in/sanjaybaskaran)
